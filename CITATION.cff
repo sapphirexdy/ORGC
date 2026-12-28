@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use ORGC in your research, please cite the paper below."
+type: software
+title: "ORGC: Ollivier-Ricci Graph Coarsening"
+authors:
+  - family-names: Xue
+    given-names: Dunyao
+  - family-names: Meng
+    given-names: Cheng
+  - family-names: Dai
+    given-names: Wenlin
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Geometry-Aware Graph Coarsening via Ollivier-Ricci Curvature"
+  authors:
+    - family-names: Xue
+      given-names: Dunyao
+    - family-names: Meng
+      given-names: Cheng
+    - family-names: Dai
+      given-names: Wenlin
+  collection-title: "International Conference on Learning Representations"
+  year: 2027
+  url: https://openreview.net/forum?id=FpBiPA2CsW
