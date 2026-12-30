@@ -1,7 +1,5 @@
 # ORGC · Geometry-Aware Graph Coarsening via Ollivier-Ricci Curvature
 
-**Dunyao Xue, Cheng Meng, Wenlin Dai**  
-Institute of Statistics and Big Data, Renmin University of China  
 International Conference on Learning Representations (ICLR), 2027
 
 [Paper](https://sapphirexdy.github.io/assets/pdf/orgc-iclr-2027.pdf) · [OpenReview](https://openreview.net/forum?id=FpBiPA2CsW) · [Implementation](orgc.py) · [Demo](demo_sbm.py) · [Citation](#citation)
@@ -86,17 +84,7 @@ python -m unittest discover -s tests -v
 
 ## Citation
 
-If you use ORGC in your research, please cite our paper.
-
-```bibtex
-@inproceedings{xue2027orgc,
-  title     = {Geometry-Aware Graph Coarsening via {Ollivier-Ricci} Curvature},
-  author    = {Xue, Dunyao and Meng, Cheng and Dai, Wenlin},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=FpBiPA2CsW}
-}
-```
+If you use ORGC in your research, please cite the [paper](https://openreview.net/forum?id=FpBiPA2CsW). The full citation is available in [BibTeX](references.bib#L1-L7) and [CITATION.cff](CITATION.cff).
 
 ## References
 
@@ -105,4 +93,8 @@ If you use ORGC in your research, please cite our paper.
 3. Rémi Flamary et al. [POT: Python Optimal Transport](https://jmlr.org/papers/v22/20-451.html). *Journal of Machine Learning Research*, 22(78), 1–8, 2021.
 4. Paul W. Holland, Kathryn Blackmond Laskey, and Samuel Leinhardt. [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733%2883%2990021-7). *Social Networks*, 5(2), 109–137, 1983.
 
-[BibTeX references](references.bib) · [Citation metadata](CITATION.cff) · [MIT license](LICENSE)
+## Contributors
+
+[OpenAI Codex](https://github.com/openai/codex) assisted with organizing the implementation, building the synthetic graph demo, writing tests, and preparing the documentation.
+
+[All references (BibTeX)](references.bib) · [MIT license](LICENSE)
